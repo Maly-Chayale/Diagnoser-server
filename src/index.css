@@ -11,3 +11,21 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.products-list
+{
+  display: flex;
+  border: solid, 2px, black
+}
+.products
+{
+  border: solid, 2px, black
+
+}
+.products
+{
+  display: flex;
+  flex-direction: row;
+   border: solid, 20 px, black
+}
+
