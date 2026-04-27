@@ -1,0 +1,2 @@
+# Diagnoser-server
+C# - שרת
